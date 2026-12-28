@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="sl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Pivnica KM, Lendava</title>
+<meta name="description" content="Sveže točeno, dobra družba. Pivnica KM v Lendavi.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%23ff5a1f'/><path d='M4 18q6-6 12 0t12 0v14H4z' fill='%23fff'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@800&amp;family=Onest:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3a08a;--ink:#1f120a;--pale:#fff0eb;--d:Sora,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 Onest,system-ui,sans-serif;transition:background .9s ease-out;overflow-x:hidden}
+a{color:inherit}button,input,select{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.demo{background:var(--ink);color:var(--pale);font-size:13px;text-align:center;padding:7px 16px}
+header{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:26px;padding:12px clamp(18px,4vw,60px);background:var(--bg);transition:background .9s ease-out}
+.logo{font:800 22px/1 var(--d);text-decoration:none;margin-right:auto}
+nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+#lang{border:0;background:none;min-width:44px;height:44px;font-weight:600;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:0;border-radius:99px;background:var(--ink);color:var(--pale);font-weight:600;text-decoration:none;cursor:pointer;transition:transform .18s ease-out}.btn:active{transform:scale(.96)}
+.hero{position:relative;min-height:calc(100svh - 107px);display:grid;grid-template-columns:1fr minmax(300px,38vw) 1fr;padding:0 clamp(18px,4vw,60px) 34px;overflow:hidden}
+.big{position:absolute;inset:3vh 0 auto;text-align:center;font:800 clamp(60px,15.6vw,270px)/.95 var(--d);letter-spacing:-.06em;color:var(--pale);white-space:nowrap;pointer-events:none}
+.gl{grid-column:2;position:relative;align-self:end;height:min(84svh,800px);width:100%}
+.l{align-self:end;position:relative;max-width:330px}.l h1{font:500 clamp(20px,1.9vw,28px)/1.25 var(--d);letter-spacing:-.02em;margin-bottom:22px}
+.st{display:flex;align-items:center;gap:9px;font-weight:600;margin-bottom:14px}.st i{width:10px;height:10px;border-radius:50%;background:var(--ink)}.st.on i{animation:p 1.8s infinite}@keyframes p{50%{opacity:.25}}
+.pick{align-self:end;justify-self:end;position:relative;width:min(100%,300px)}
+.pick button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:50px;border:0;border-bottom:2px solid var(--ink);background:none;text-align:left;font-weight:500;cursor:pointer;transition:padding .25s ease-out}
+.pick [aria-pressed=true]{padding-left:14px;font-weight:600;background:var(--ink);color:var(--pale);padding-right:14px}
+.pick p{min-height:54px;margin-bottom:12px}
+section{padding:clamp(72px,10vw,140px) clamp(18px,4vw,60px)}
+h2{font:800 clamp(36px,6.4vw,100px)/.98 var(--d);letter-spacing:-.055em}
+.menu{background:var(--pale)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px;margin-bottom:44px}
+.f{display:flex;flex-wrap:wrap;gap:8px}.f button{min-height:44px;padding:0 18px;border:2px solid var(--ink);border-radius:99px;background:none;font-weight:500;cursor:pointer}.f [aria-pressed=true]{background:var(--ink);color:var(--pale)}
+#items{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(30px,6vw,100px)}
+#items div{display:grid;grid-template-columns:1fr auto;padding:18px 0;border-top:2px solid var(--ink)}
+#items b{font:500 clamp(17px,1.6vw,22px)/1.3 var(--d);letter-spacing:-.03em}#items span{font-weight:600;font-size:19px}#items small{font-size:15px;grid-column:1/-1;margin-top:3px}
+.nt{font-size:14px;margin-top:26px}
+.week{background:var(--ink);color:var(--pale)}
+.ev{display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;gap:2px}
+.ev article{padding:22px 20px 26px;min-height:270px;display:flex;flex-direction:column;background:var(--k);color:var(--ink)}
+.ev strong{font:800 clamp(38px,4vw,64px)/1 var(--d);letter-spacing:-.06em}.ev h3{font:500 19px/1.25 var(--d);letter-spacing:-.03em;margin-top:auto}.ev p{margin-top:6px;font-size:15px}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,100px)}
+.book .in p{margin-top:22px;max-width:36ch}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}label{font-weight:600;font-size:15px;display:grid;gap:6px;min-width:0}.w{grid-column:1/-1}
+input,select{width:100%;min-width:0;height:54px;border:2px solid var(--ink);background:var(--pale);border-radius:10px;padding:0 14px;font-weight:500;appearance:none;font-size:17px}
+#ok{font-weight:600}
+footer{background:var(--ink);color:var(--pale);display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;padding:30px clamp(18px,4vw,60px)}
+@media(max-width:860px){
+ header{gap:8px}nav{display:none}
+ .hero{display:flex;flex-direction:column;min-height:0;padding-bottom:36px}.big{top:12px;font-size:21vw}
+ .gl{height:min(58svh,460px);order:0;margin-top:34px}.l{order:1;max-width:none;align-self:stretch}.pick{order:2;width:100%;margin-top:28px;align-self:stretch}
+ #items,.book{grid-template-columns:1fr}.ev{grid-template-columns:1fr 1fr}.ev article{min-height:210px;padding:16px 14px}.ev h3{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.big,h2,.ev strong,.logo,.l h1,#items b,.ev h3{font-weight:800!important}.big{letter-spacing:-.03em!important;font-size:clamp(44px,13vw,220px)!important}@media(max-width:860px){.logo{font-size:22px!important;white-space:nowrap}header .btn{padding:0 16px}}</style></head><body>
+<div class="demo" data-t="demo"></div>
+<header><a class="logo" href="#">Pivnica KM</a><nav><a href="#pijaca" data-t="n1"></a><a href="#teden" data-t="n2"></a></nav><button id="lang" aria-label="Switch language">EN</button><a class="btn" href="#miza" data-t="bk"></a></header>
+<main><div class="hero"><div class="big" id="big" aria-hidden="true">Pšenično</div>
+<div class="l"><div class="st" id="st"><i></i><span></span></div><h1 data-t="h1"></h1><a class="btn" href="#pijaca" data-t="see"></a></div>
+<svg class="gl" viewBox="0 0 400 640" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+<defs><clipPath id="cp"><path d="M98 84L122 584H278L302 84Z"/></clipPath>
+<linearGradient id="lg" x1="0" y1="1" x2="0" y2="0"><stop id="g0"/><stop id="g1" offset="1"/></linearGradient></defs>
+<path d="M84 60L112 604H288L316 60Z" fill="#fff" fill-opacity=".3"/><g clip-path="url(#cp)"><path id="liq" fill="url(#lg)"/><path id="foam" fill="#fff8ea"/><g id="ice" fill="#fff" fill-opacity=".42" stroke="#fff" stroke-opacity=".75" stroke-width="2.5"></g><g id="bub" fill="#fff" fill-opacity=".75"></g></g><path d="M84 60L112 604H288L316 60" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/><path d="M116 130L132 470" stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none" opacity=".7"/><g id="gar"></g></svg>
+<div class="pick"><p id="desc"></p><div id="pk"></div></div></div>
+<section class="menu" id="pijaca"><div class="top"><h2 data-t="n1"></h2><div class="f" id="f"></div></div><div id="items"></div><p class="nt" data-t="fake"></p></section>
+<section class="week" id="teden"><h2 data-t="wk"></h2><div class="ev" id="ev"></div></section>
+<section class="book" id="miza"><div class="in"><h2 data-t="bk2"></h2><p data-t="bkp"></p></div>
+<form id="fm"><label><span data-t="d"></span><input type="date" id="date" required></label><label><span data-t="h"></span><select id="time"></select></label><label><span data-t="ppl"></span><select id="ppl"></select></label><label><span data-t="tel"></span><input type="tel" required autocomplete="tel"></label><label class="w"><span data-t="nm"></span><input required autocomplete="name"></label><button class="btn w" data-t="send"></button><p id="ok" class="w" role="status"></p></form></section></main>
+<footer><span data-t="ad"></span><span data-t="hr"></span><span>Osnutek: Echo Studio, echostudio-si.com</span></footer>
+<script>
+const $=i=>document.getElementById(i),T={"sl": {"demo": "Osnutek, ni uradna stran podjetja. Cene, urnik in besedila so primeri.", "n1": "Pivo", "n2": "Ta teden", "bk": "Rezervacija", "h1": "Sveže točeno, dobra družba. Pivnica KM v Lendavi.", "see": "Celotna ponudba", "fake": "Ponudba in cene so primeri. (izmišljen podatek)", "wk": "Ta teden", "bk2": "Miza za tekmo", "bkp": "Pustite ime in telefon. Mizo držimo petnajst minut. (izmišljen podatek)", "d": "Dan", "h": "Ura", "ppl": "Koliko vas bo", "tel": "Telefon", "nm": "Ime", "send": "Rezervirajte mizo", "ok": "Zabeleženo. To je osnutek, zato rezervacija ni bila poslana.", "ad": "Lendava", "hr": "Urnik po dogovoru z vami"}, "en": {"demo": "A draft, not the company's official site. Prices, hours and texts are examples.", "n1": "Beer", "n2": "This week", "bk": "Book", "h1": "Freshly poured, in good company. Pivnica KM, Lendava.", "see": "See everything", "fake": "Items and prices are examples. (made-up data)", "wk": "This week", "bk2": "A table for the match", "bkp": "Leave a name and a phone number. We hold the table for fifteen minutes. (made-up data)", "d": "Day", "h": "Time", "ppl": "How many of you", "tel": "Phone", "nm": "Name", "send": "Book a table", "ok": "Noted. This is a draft, so no booking was sent.", "ad": "Lendava", "hr": "Hours to be added"}};
+const D=[{"b": "Pšenično", "n": "Pšenično pivo", "pr": "3,8", "c": ["#e8b737", "#ffe795"], "bg": "#f3a08a", "p": "#fff0eb", "g": "", "sl": "Mehko, z vonjem po banani.", "en": "Soft, with a hint of banana."}, {"b": "Radler", "n": "Radler", "pr": "3,0", "c": ["#ecc62b", "#fff09a"], "bg": "#b9a9ec", "p": "#f4f0ff", "g": "", "sl": "Limona in pivo, na pol.", "en": "Half lemon, half beer."}, {"b": "Svetlo", "n": "Svetlo pivo", "pr": "3,2", "c": ["#e39a12", "#ffd45c"], "bg": "#7fb8e6", "p": "#eaf5fe", "g": "", "sl": "Hladno, s pravo peno.", "en": "Cold, with a proper head."}, {"b": "Temno", "n": "Temno pivo", "pr": "3,6", "c": ["#2a130a", "#6b3818"], "bg": "#f0b43c", "p": "#fff4da", "g": "", "sl": "Kava, kakav, praženi slad.", "en": "Coffee, cocoa, roasted malt."}, {"b": "IPA", "n": "IPA", "pr": "4,2", "c": ["#d9711a", "#ffb552"], "bg": "#8fcf9d", "p": "#eefaf0", "g": "", "sl": "Grenko in sadno.", "en": "Bitter and fruity."}];
+let L='sl',di=0,cat=0;
+for(const k of [].map(i=>[[150,205,14],[222,190,-18],[190,272,30],[262,262,8]][i-1]))$('ice').innerHTML+=`<rect x="-31" y="-31" width="62" height="62" rx="12" data-p="${k}"/>`;
+$('bub').innerHTML=[...Array(16)].map((_,i)=>`<circle r="${2+i%4}" cx="${105+i*37%190}"/>`).join('');
+let lv=0,to=1,cols=D[0].c;const cx=[...$('ice').children],bb=[...$('bub').children],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function paint(){$('g0').setAttribute('stop-color',cols[0]);$('g1').setAttribute('stop-color',cols[1])}paint();
+function anim(t){t/=1000;lv+=(to-lv)*(to?.035:.14);if(still)lv=to;if(!to&&lv<.03){to=1;cols=D[di].c;paint();gar()}
+ const y=590-lv*440,a=5+Math.abs(to-lv)*24;let d=`M40 610V${y}`;for(let i=0;i<=16;i++)d+=`L${40+i*20} ${y+Math.sin(i*.6+t*2.6)*a*(still?0:1)}`;$('liq').setAttribute('d',d+'V610Z');$('foam').setAttribute('d',d+'V'+(y+58)+'H40Z');
+ cx.forEach((r,i)=>{const[X,Y,A]=r.dataset.p.split(',').map(Number),b=still?0:Math.sin(t*1.3+i*2);r.setAttribute('transform',`translate(${X+b*3} ${Math.min(372,Y+(1-lv)*230+b*5)}) rotate(${A+b*5+(1-lv)*60})`)});
+ bb.forEach((c,i)=>{const s=((t*.16*(1+i%3*.4)+i*.137)%1);c.setAttribute('cy',586-s*(586-y));c.setAttribute('opacity',still?0:1-s)});requestAnimationFrame(anim)}requestAnimationFrame(anim);
+function gar(){$('gar').innerHTML=""}gar();
+function pick(i){di=i;to=0;const d=D[i];document.documentElement.style.setProperty('--bg',d.bg);document.documentElement.style.setProperty('--pale',d.p);$('big').textContent=d.b;$('desc').textContent=d[L];[...$('pk').children].forEach((b,j)=>b.ariaPressed=j==i)}
+$('pk').innerHTML=D.map((d,i)=>`<button aria-pressed="${!i}">${d.n}<span>${d.pr} €</span></button>`).join('');[...$('pk').children].forEach((b,i)=>b.onclick=()=>pick(i));
+const C={"sl": ["Vse", "Točeno", "Prigrizki", "Brez alkohola"], "en": ["All", "On tap", "Snacks", "Alcohol-free"]};
+const M=[[1, "Svetlo pivo", "3,2", "0,5 l", "0.5 l"], [1, "Temno pivo", "3,6", "0,5 l", "0.5 l"], [1, "IPA", "4,2", "0,4 l", "0.4 l"], [1, "Pšenično pivo", "3,8", "0,5 l", "0.5 l"], [2, "Pečena rebrca", "11", "Krompirček, omaka", "Fries, sauce"], [2, "Piščančje peruti", "8,5", "Pekoče ali medene", "Hot or honey"], [2, "Nachos", "6", "Sir, salsa", "Cheese, salsa"], [3, "Brezalkoholno pivo", "3,0", "0,5 l", "0.5 l"], [3, "Domača limonada", "3,2", "", ""]];
+function items(){$('items').innerHTML=M.filter(m=>!cat||m[0]==cat).map(m=>`<div><b>${m[1]}</b><span>${m[2]} €</span><small>${L=='sl'?m[3]:m[4]}</small></div>`).join('');[...$('f').children].forEach((b,i)=>b.ariaPressed=i==cat)}
+const E=[["Čet", "Thu", "Pub kviz", "Pub quiz", "20.00", "20:00", "#b9a9ec"], ["Pet", "Fri", "Koncert", "Live concert", "21.00", "21:00", "#7fb8e6"], ["Sob", "Sat", "Tekma na velikem zaslonu", "The match on the big screen", "18.00", "18:00", "#f0b43c"], ["Ned", "Sun", "Rebrca in pivo", "Ribs and beer", "Od 13.00", "From 13:00", "#8fcf9d"]];
+function lang(){const t=T[L];document.documentElement.lang=L;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);$('lang').textContent=L=='sl'?'EN':'SL';$('desc').textContent=D[di][L];$('f').innerHTML=C[L].map(c=>`<button>${c}</button>`).join('');[...$('f').children].forEach((b,i)=>b.onclick=()=>{cat=i;items()});items();
+ $('ev').innerHTML=E.map(e=>{const o=L=='sl'?0:1;return`<article style="--k:${e[6]}"><strong>${e[o]}</strong><h3>${e[2+o]}</h3><p>${e[4+o]}</p></article>`}).join('');
+ $('st').lastElementChild.textContent=t.ad.split(', ').slice(0,2).join(', ');$('ok').textContent=''}
+$('lang').onclick=()=>{L=L=='sl'?'en':'sl';lang()};
+$('time').innerHTML=[...Array(12)].map((_,i)=>`<option>${17+(i>>1)}.${i%2?'30':'00'}</option>`).join('');$('ppl').innerHTML=[...Array(9)].map((_,i)=>`<option${i==1?' selected':''}>${i+1}</option>`).join('');
+$('date').valueAsDate=new Date();$('date').min=$('date').value;$('fm').onsubmit=e=>{e.preventDefault();$('ok').textContent=T[L].ok};lang();
+</script></body></html>
