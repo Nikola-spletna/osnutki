@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="sl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Frizerstvo Maja, Glavni trg, Slovenj Gradec</title>
+<meta name="description" content="Frizerski salon na Glavnem trgu v Slovenj Gradcu.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23233330'/><path d='M8 6c0 10 8 10 8 20M16 6c0 10 8 10 8 20' stroke='%23e08a4e' stroke-width='3' fill='none'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&amp;family=Figtree:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--bg:#dde3cf;--ink:#22281a;--mute:#515b43;--line:#22281a2e;--hair:#a2501f;--d:Gloock,serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.demo{background:var(--ink);color:var(--bg);font-size:13px;text-align:center;padding:7px 16px;position:relative;z-index:5}
+.hero{position:relative;height:calc(100svh - 35px);min-height:600px;overflow:hidden}
+#hair{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
+header{position:absolute;z-index:3;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,72px);pointer-events:none}
+header>*{pointer-events:auto}
+.logo{font:500 27px/1 var(--d);text-decoration:none}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;border-radius:4px;transition:transform .2s ease-out}
+.btn:active{transform:scale(.97)}
+.copy{position:absolute;z-index:2;left:clamp(20px,5vw,72px);bottom:clamp(32px,8vh,84px);max-width:min(600px,38vw);pointer-events:none}
+.copy>*{pointer-events:auto}
+h1{font:400 clamp(58px,8.6vw,136px)/.9 var(--d);letter-spacing:-.035em}h1 em{display:block;color:var(--hair);transition:color .6s}
+.copy p{margin:34px 0 24px;max-width:36ch;font-size:18px}
+.shades{position:absolute;z-index:3;right:clamp(20px,5vw,72px);bottom:clamp(32px,8vh,84px);background:var(--bg);padding:14px 16px;border-radius:6px}
+.shades p{font-size:14px;margin-bottom:8px}.shades div{display:flex;gap:4px}
+.shades button{width:44px;height:44px;border:0;background:none;padding:6px;cursor:pointer;border-radius:50%}
+.shades i{display:block;width:100%;height:100%;border-radius:50%;background:var(--c);box-shadow:0 0 0 0 var(--ink);transition:box-shadow .2s}
+.shades [aria-pressed=true] i{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--ink)}
+section{padding:clamp(80px,12vw,168px) clamp(20px,5vw,72px)}
+h2{font:400 clamp(42px,6vw,84px)/1 var(--d);letter-spacing:-.025em}
+.prices{display:grid;grid-template-columns:1fr 1.7fr;gap:clamp(36px,6vw,100px)}
+.prices .side p{margin-top:20px;max-width:32ch;color:var(--mute)}
+dl>div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+dt{font:400 clamp(24px,2.7vw,36px)/1.15 var(--d)}dt small{display:block;font:400 15px/1.5 Figtree,sans-serif;color:var(--mute);margin-top:4px}
+dd{font-size:20px;font-weight:500;white-space:nowrap}
+.about{background:var(--hair);color:#fff;transition:background .6s}
+.about blockquote{font:italic 400 clamp(34px,5.4vw,80px)/1.08 var(--d);letter-spacing:-.02em;max-width:19ch}
+.about p{margin-top:32px;max-width:48ch}
+.visit{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:end}
+.visit .tel{font:400 clamp(44px,7.4vw,112px)/1 var(--d);letter-spacing:-.03em;text-decoration:none;display:inline-block;margin:18px 0 20px;white-space:nowrap}
+table{width:100%;border-collapse:collapse}td{padding:12px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.today td{font-weight:600;color:var(--hair)}
+footer{padding:22px clamp(20px,5vw,72px) 34px;font-size:14px;color:var(--mute)}
+@media(max-width:760px){
+ #hair{height:56%}.logo{background:var(--bg);padding:14px 16px;border-radius:4px}.hero{min-height:660px}.copy{right:20px;max-width:none;bottom:104px}.copy p{margin:20px 0 16px;font-size:17px}
+ h1{font-size:clamp(56px,17vw,76px)}
+ .shades{left:20px;right:20px;bottom:18px;padding:0;display:flex;align-items:center;justify-content:space-between}.shades p{margin:0}
+ .prices,.visit{grid-template-columns:1fr}
+ .visit .tel{font-size:12.4vw}
+}
+h1{font-size:clamp(52px,7vw,112px)!important;line-height:.98!important}h1 em,.about blockquote{font-style:normal!important}</style></head><body>
+<div class="demo">Osnutek, ni uradna stran podjetja. Cene, urnik in besedila so primeri.</div>
+<main><div class="hero">
+ <canvas id="hair" aria-hidden="true"></canvas>
+ <header><a class="logo" href="#">Maja</a><a class="btn" href="tel:+38628843177">Pokličite</a></header>
+ <div class="copy"><h1>Na Glavni trg <em>po nove lase.</em></h1><p>Frizerstvo Maja, Glavni trg 41, Slovenj Gradec. Striženje, barvanje, nega.</p><a class="btn" href="#cenik">Poglejte cenik</a></div>
+ <div class="shades"><p id="sn">Odtenek: baker</p><div id="sw"></div></div>
+</div>
+<section class="prices" id="cenik"><div class="side"><h2>Cenik</h2><p>Cene so primeri. (izmišljen podatek)</p></div>
+<dl><div><dt>Žensko striženje<small>umivanje, striženje, sušenje</small></dt><dd>28 €</dd></div><div><dt>Moško striženje</dt><dd>16 €</dd></div><div><dt>Barvanje narastka</dt><dd>36 €</dd></div><div><dt>Trajna<small>za kodre, ki zdržijo</small></dt><dd>od 48 €</dd></div><div><dt>Svečana frizura<small>poroka, maturantski ples</small></dt><dd>od 40 €</dd></div></dl></section>
+<section class="about"><blockquote>Kodre pustimo kodraste.</blockquote><p>Najprej pogledamo, kaj lasje delajo sami od sebe. Potem jih strižemo tako, da jim ni treba nasprotovati vsako jutro.</p></section>
+<section class="visit" id="obisk"><div><h2>Termin</h2><a class="tel" href="tel:+38628843177">02 884 31 77</a><p>Glavni trg 41, Slovenj Gradec<br>Urnik je primer. (izmišljen podatek)</p></div>
+<table id="hrs"><tbody><tr><td>Ponedeljek</td><td>8.00–18.00</td></tr><tr><td>Torek</td><td>8.00–18.00</td></tr><tr><td>Sreda</td><td>8.00–18.00</td></tr><tr><td>Četrtek</td><td>8.00–18.00</td></tr><tr><td>Petek</td><td>8.00–18.00</td></tr><tr><td>Sobota</td><td>8.00–12.00</td></tr><tr><td>Nedelja</td><td>zaprto</td></tr></tbody></table></section></main>
+<footer>Osnutek: Echo Studio, echostudio-si.com</footer>
+<script>
+const S=[['baker',[92,34,14],[232,140,78],'#a2501f'],['kostanj',[38,20,14],[150,92,58],'#6d3d25'],['med',[128,82,30],[246,206,128],'#8a5a14'],['platina',[142,134,124],[250,245,234],'#6f675c'],['češnja',[52,6,20],[190,44,72],'#8d1838']];
+S.unshift(S.splice(4,1)[0]);document.documentElement.style.setProperty('--hair',S[0][3]);document.getElementById('sn').textContent='Odtenek: '+S[0][0];let cur=S[0].slice(1,3).map(a=>[...a]),tgt=S[0];
+const c=document.getElementById('hair'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W,H,st=[],mob;const N=30;
+let seed=7;const R=()=>(seed=(seed*16807)%2147483647)/2147483647;
+function size(){const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=r.width;H=r.height;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);mob=innerWidth<=760;seed=7;st=[];
+ const x0=mob?-.08*W:.46*W,x1=W*1.06,L=mob?5:8,n=mob?460:820;
+ const locks=[...Array(L)].map((_,i)=>({c:x0+(x1-x0)*(i+.5)/L,ph:R()*6,len:(mob?.76:.8)+R()*.24-(mob?0:.16*(1-i/L)),amp:9+R()*7}));
+ for(let i=0;i<n;i++){const u=R(),k=Math.min(L-1,u*L|0),l=locks[k];st.push({l,r:x0+(x1-x0)*u,o:(R()+R()-1)*(x1-x0)/L*.92,w:.8+R()*2.1,t:i/n*.75+R()*.25,len:l.len*(.86+R()*.14),j:R()*6,q:new Float32Array(N),v:new Float32Array(N)})}
+ st.sort((a,b)=>a.t-b.t)}
+let px=-999,py=0,vx=0;
+c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),nx=e.clientX-r.left;if(px>-900)vx=Math.max(-40,Math.min(40,nx-px));px=nx;py=e.clientY-r.top});
+c.addEventListener('pointerleave',()=>px=-999);
+function frame(t){t=still?0:t/1000;
+ for(let a=0;a<2;a++)for(let b=0;b<3;b++)cur[a][b]+=(tgt[a+1][b]-cur[a][b])*(still?1:.06);
+ x.clearRect(0,0,W,H);
+ const G=[];for(let i=0;i<9;i++){const m=i/8,g=x.createLinearGradient(0,0,0,H),mix=(k)=>'rgb('+cur[0].map((v,j)=>v+(cur[1][j]-v)*Math.max(0,Math.min(1,k))|0)+')';
+  g.addColorStop(0,mix(m*.35));g.addColorStop(.2,mix(m*.6));g.addColorStop(.34,mix(m*1.15));g.addColorStop(.48,mix(m*.6));g.addColorStop(.72,mix(m*.95));g.addColorStop(1,mix(m*.5));G.push(g)}
+ x.lineCap='round';
+ for(const s of st){const l=s.l;x.beginPath();let lx=0,ly=0;
+  for(let i=0;i<N;i++){const f=i/(N-1),y=-12+f*s.len*H;
+   let X=s.r*(1-f**.7)+(l.c+s.o*(1-f*f*.72))*f**.7+Math.sin(f*21+l.ph+Math.sin(t*.5+l.ph)*.25)*l.amp*Math.min(1,f*2.2)+Math.sin(t*.8+s.j+f*3)*2.4*f;
+   s.v[i]+=-s.q[i]*.022;s.v[i]*=.9;s.q[i]+=s.v[i];
+   const dx=X+s.q[i]-px,dy=y-py,dd=dx*dx+dy*dy;if(dd<8100)s.v[i]+=vx*.085*f*(1-dd/8100);
+   if(i&&i<N)s.q[i]+=(s.q[i-1]-s.q[i])*.05;X+=s.q[i];
+   if(!i)x.moveTo(X,y);else x.quadraticCurveTo(lx,ly,(lx+X)/2,(ly+y)/2);lx=X;ly=y}
+  x.lineTo(lx,ly);x.lineWidth=s.w;x.strokeStyle=G[Math.min(8,s.t*9|0)];x.stroke()}
+ vx*=.8;if(vis)requestAnimationFrame(frame);else run=false}
+let vis=true,run=true;new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis&&!run){run=true;requestAnimationFrame(frame)}}).observe(c);
+addEventListener('resize',size);size();requestAnimationFrame(frame);
+const sw=document.getElementById('sw');S.forEach((s,i)=>{const b=document.createElement('button');b.ariaLabel='Odtenek '+s[0];b.ariaPressed=i==0;b.innerHTML=`<i style="--c:rgb(${s[2].map((v,j)=>(v*.65+s[1][j]*.35)|0)})"></i>`;b.onclick=()=>{tgt=s;[...sw.children].forEach(o=>o.ariaPressed=o==b);document.documentElement.style.setProperty('--hair',s[3]);document.getElementById('sn').textContent='Odtenek: '+s[0]};sw.append(b)});
+document.querySelectorAll('#hrs tr')[(new Date().getDay()+6)%7].className='today';
+</script></body></html>
